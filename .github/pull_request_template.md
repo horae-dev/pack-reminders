@@ -14,7 +14,6 @@ Closes #<issue>
 - [ ] CI green: the **CI OK** check (lockfile, lint, types, tests, gitleaks)
 - [ ] `uv run pre-commit run --all-files` passes locally
 - [ ] Fixtures synthetic (no personal data, no secret, no real host)
-- [ ] Commits carry `Graft-Agent`, `Graft-Model` and `Graft-Task` trailers
 
 ## For the maintainer to judge
 
